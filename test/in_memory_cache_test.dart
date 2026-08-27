@@ -1,4 +1,4 @@
-import 'package:app_cache_in_memory/app_cache_in_memory.dart';
+import 'package:in_memory_cache/in_memory_cache.dart';
 import 'package:test/test.dart';
 
 void main() {

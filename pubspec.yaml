@@ -1,14 +1,14 @@
-name: app_cache_in_memory
-description: A starting point for Dart libraries or applications.
+name: in_memory_cache
+description: Simple in-memory cache for Dart and Flutter.
+repository: https://github.com/saifymatteo/in-memory-cache
+
 version: 1.0.0
-# repository: https://github.com/my_org/my_repo
 
 environment:
-  sdk: ^3.12.2
+  sdk: '>=3.9.0 <4.0.0'
 
-# Add regular dependencies here.
 dependencies:
-  # path: ^1.9.0
+  logging: ^1.3.0
 
 dev_dependencies:
   lints: ^6.0.0
