@@ -9,5 +9,7 @@ pubspec.lock
 .vscode/settings.json
 
 # LLM
+.agents
 .pi
 .codegraph
+.mcp.json
